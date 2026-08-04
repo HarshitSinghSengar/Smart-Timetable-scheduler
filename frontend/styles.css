@@ -1,0 +1,85 @@
+/* Base styling */
+body {
+  font-family: Inter, Arial, Helvetica, sans-serif;
+  background: url("image.jpg") no-repeat center center fixed; /* 👉 Add your image path here */
+  background-size: cover; /* make image cover full screen */
+  color: #222;
+  padding: 20px;
+}
+
+/* Container styling */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.9); /* semi-transparent so background is visible */
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Controls section */
+.controls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+/* Buttons */
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+button:hover {
+  background: #1e4ed8;
+}
+
+/* Inputs & Select */
+input,
+select {
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  outline: none;
+  transition: border 0.2s ease;
+}
+input:focus,
+select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+/* Results section */
+#results {
+  margin-top: 12px;
+}
+
+/* Timetable cards */
+.timetable {
+  border: 1px solid #eee;
+  padding: 8px;
+  margin-bottom: 10px;
+  background: #fafafa;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Timetable header */
+.tt-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Small text */
+.small {
+  font-size: 12px;
+  color: #666;
+}
